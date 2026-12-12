@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2E0F24">
+  <title>Feliz aniversário</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="hero" id="inicio">
+    <p class="hero__data" id="hero-data"></p>
+    <h1 class="hero__titulo" id="hero-titulo">
+      <span class="hero__saudacao" aria-hidden="true">Feliz aniversário,</span>
+      <span class="hero__nome" id="hero-nome" aria-hidden="true"></span>
+    </h1>
+    <div class="hero__rodape">
+      <p class="hero__contagem" id="contagem" aria-live="polite"></p>
+      <a class="hero__rolar" href="#carta"><span>Role para começar</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="carta" id="carta" aria-labelledby="carta-titulo">
+      <div class="carta__miolo">
+        <h2 class="carta__titulo" id="carta-titulo"></h2>
+        <div class="carta__texto" id="carta-texto"></div>
+        <p class="carta__assinatura" id="carta-assinatura"></p>
+      </div>
+    </section>
+
+    <section class="buque" id="buque" aria-labelledby="buque-titulo">
+      <div class="buque__palco">
+        <div class="buque__texto">
+          <h2 class="buque__titulo" id="buque-titulo"></h2>
+          <p class="buque__frase" id="buque-frase"></p>
+        </div>
+        <div class="buque__cena" id="buque-cena">
+          <img class="buque__reserva" src="fotos/buque.jpg" alt="Buquê de margaridas brancas embrulhado em papel kraft, com eucalipto e laço verde-oliva">
+        </div>
+      </div>
+    </section>
+
+    <section class="historia" id="historia" aria-labelledby="historia-titulo">
+      <div class="historia__palco">
+        <div class="livro" id="livro"><div class="livro__corpo"></div></div>
+      </div>
+    </section>
+
+    <section class="motivos" id="motivos" aria-labelledby="motivos-titulo">
+      <h2 class="motivos__titulo" id="motivos-titulo"></h2>
+      <ul class="motivos__lista" id="motivos-lista"></ul>
+    </section>
+
+    <section class="final" id="final" aria-labelledby="final-convite">
+      <div class="vela" id="vela" aria-hidden="true">
+        <span class="vela__brilho"></span>
+        <span class="vela__chama"></span>
+        <span class="vela__pavio"></span>
+        <span class="vela__fumaca"><i></i><i></i><i></i></span>
+        <span class="vela__corpo"></span>
+      </div>
+
+      <div class="final__antes" id="final-antes">
+        <p class="final__convite" id="final-convite"></p>
+        <button class="botao" type="button" id="apagar"></button>
+      </div>
+
+      <div class="final__depois" id="final-depois" hidden>
+        <h2 class="final__titulo" id="final-titulo" tabindex="-1"></h2>
+        <p class="final__texto" id="final-texto"></p>
+        <p class="final__assinatura" id="final-assinatura"></p>
+        <button class="botao-texto" type="button" id="acender">Acender a vela de novo</button>
+      </div>
+    </section>
+  </main>
+
+  <button class="musica" type="button" id="musica" hidden aria-pressed="false">Tocar nossa música</button>
+
+  <script src="conteudo.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="app.js" defer></script>
+  <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.170.0/build/three.module.js" } }</script>
+  <script type="module" src="buque.js"></script>
+</body>
+</html>
