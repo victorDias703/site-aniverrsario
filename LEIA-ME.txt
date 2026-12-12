@@ -1,0 +1,10 @@
+Coloque as fotos nesta pasta com estes nomes:
+
+  Linha do tempo (fotos em pé ficam melhores, formato 4:5):
+    momento-1.jpg  momento-2.jpg  momento-3.jpg  momento-4.jpg  momento-5.jpg
+
+Quer outros nomes, .png, ou mais/menos momentos? Edite o arquivo conteudo.js.
+Dica: fotos com até ~1600px de largura deixam o site leve e rápido.
+
+  buque.jpg é a foto do buquê: aparece no lugar do buquê 3D se o
+  navegador não conseguir mostrar 3D. Pode deixar aí.
